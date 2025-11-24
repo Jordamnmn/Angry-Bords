@@ -23,8 +23,8 @@ public class BirdThrowScript : MonoBehaviour
 
     }
 
-    private void OnLaunchBird(Vector3 mPos)
-    {
-        bird.GetComponent<BirdClass>().LaunchBird(mPos);
-    }
+    // private void OnLaunchBird(Vector3 mPos)
+    // {
+    //     bird.GetComponent<BirdClass>().LaunchBird(mPos);
+    // }
 }
